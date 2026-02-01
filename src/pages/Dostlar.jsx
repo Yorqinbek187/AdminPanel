@@ -5,7 +5,7 @@ import Abdurahmon from "../assets/Abdurahmon.png";
 import Mirjalol from "../assets/Mirjalol.png";
 import Nurdavlet from "../assets/Nurdavlet.png";
 import Fazliddin from "../assets/Fazliddin.png";
-import Xafiz from "../assets/Xafiz.png";
+import Xafiz from "../assets/Xafiz1.png";
 import Otabek from "../assets/Otabek.png";
 import Abdujabbor from "../assets/Abdujabbor.png";
 import Muhammad from "../assets/Muhammad.png";
